@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T17:26:01.924303018Z",
+  "generated_at": "2026-12-02T17:03:20.219157864Z",
   "use_cases": [
     {
       "bucket": "30s",
@@ -104,24 +104,23 @@
           "task_quality_score": 98
         },
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 4,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433,
+          "task_quality_score": 98
+        },
+        {
           "model": "gemma-4-31b",
           "reasoning_effort": "none",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 90,
           "cost_per_quality": 0.00008649,
           "cost_per_hour_usd": 0.003188,
           "latency_p50_s": 0.898,
           "task_quality_score": 99
-        },
-        {
-          "model": "gemma-4-31b",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 93,
-          "cost_per_quality": 0.00008451,
-          "cost_per_hour_usd": 0.003166,
-          "latency_p50_s": 0.882,
-          "task_quality_score": 98
         }
       ]
     },
@@ -156,9 +155,18 @@
           "task_quality_score": 95
         },
         {
-          "model": "qwen3-32B",
+          "model": "gemma-4-31b-fast",
           "reasoning_effort": "default",
           "rank": 3,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433,
+          "task_quality_score": 98
+        },
+        {
+          "model": "qwen3-32B",
+          "reasoning_effort": "default",
+          "rank": 4,
           "quality_score": 82,
           "cost_per_quality": 0.0001136,
           "cost_per_hour_usd": 0.003042,
@@ -168,22 +176,12 @@
         {
           "model": "mercury-voice",
           "reasoning_effort": "low",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 88,
           "cost_per_quality": 0.0003426,
           "cost_per_hour_usd": 0.006203,
           "latency_p50_s": 0.546,
           "task_quality_score": 98
-        },
-        {
-          "model": "gemini-2.5-flash-lite",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 88,
-          "cost_per_quality": 0.0000685,
-          "cost_per_hour_usd": 0.002647,
-          "latency_p50_s": 0.699,
-          "task_quality_score": 97
         }
       ]
     },
@@ -198,9 +196,18 @@
       ],
       "models": [
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433,
+          "task_quality_score": 98
+        },
+        {
           "model": "mercury-voice",
           "reasoning_effort": "low",
-          "rank": 1,
+          "rank": 2,
           "quality_score": 88,
           "cost_per_quality": 0.0003426,
           "cost_per_hour_usd": 0.006203,
@@ -210,7 +217,7 @@
         {
           "model": "gemini-2.5-flash-lite",
           "reasoning_effort": "default",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 88,
           "cost_per_quality": 0.0000685,
           "cost_per_hour_usd": 0.002647,
@@ -220,7 +227,7 @@
         {
           "model": "mercury-3",
           "reasoning_effort": "none",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 88,
           "cost_per_quality": 0.00006523,
           "cost_per_hour_usd": 0.002392,
@@ -230,7 +237,7 @@
         {
           "model": "qwen3-32B",
           "reasoning_effort": "default",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 82,
           "cost_per_quality": 0.0001136,
           "cost_per_hour_usd": 0.003042,
@@ -944,9 +951,17 @@
       ],
       "models": [
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433
+        },
+        {
           "model": "gpt-6-luna",
           "reasoning_effort": "high",
-          "rank": 1,
+          "rank": 2,
           "quality_score": 96,
           "cost_per_quality": 0.0001657,
           "cost_per_hour_usd": 0.005361,
@@ -955,7 +970,7 @@
         {
           "model": "gemini-3.8-flash",
           "reasoning_effort": "low",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 96,
           "cost_per_quality": 0.000756,
           "cost_per_hour_usd": 0.02756,
@@ -964,7 +979,7 @@
         {
           "model": "gpt-6.1-terra",
           "reasoning_effort": "default",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 96,
           "cost_per_quality": 0.0009783,
           "cost_per_hour_usd": 0.0342,
@@ -973,20 +988,11 @@
         {
           "model": "gpt-6.1-sol",
           "reasoning_effort": "default",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 96,
           "cost_per_quality": 0.001751,
           "cost_per_hour_usd": 0.07427,
           "latency_p50_s": 3.233
-        },
-        {
-          "model": "gpt-6-astra",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 96,
-          "cost_per_quality": 0.007915,
-          "cost_per_hour_usd": 0.3085,
-          "latency_p50_s": 2.46
         }
       ]
     },
@@ -1001,9 +1007,17 @@
       ],
       "models": [
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433
+        },
+        {
           "model": "mercury-3",
           "reasoning_effort": "none",
-          "rank": 1,
+          "rank": 2,
           "quality_score": 88,
           "cost_per_quality": 0.00006523,
           "cost_per_hour_usd": 0.002392,
@@ -1012,7 +1026,7 @@
         {
           "model": "gemini-2.5-flash-lite",
           "reasoning_effort": "default",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 88,
           "cost_per_quality": 0.0000685,
           "cost_per_hour_usd": 0.002647,
@@ -1021,7 +1035,7 @@
         {
           "model": "gpt-6-luna",
           "reasoning_effort": "none",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 94,
           "cost_per_quality": 0.00006988,
           "cost_per_hour_usd": 0.002813,
@@ -1030,20 +1044,11 @@
         {
           "model": "gemma-4-31b",
           "reasoning_effort": "default",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 93,
           "cost_per_quality": 0.00008451,
           "cost_per_hour_usd": 0.003166,
           "latency_p50_s": 0.882
-        },
-        {
-          "model": "gemma-4-31b",
-          "reasoning_effort": "none",
-          "rank": 5,
-          "quality_score": 90,
-          "cost_per_quality": 0.00008649,
-          "cost_per_hour_usd": 0.003188,
-          "latency_p50_s": 0.898
         }
       ]
     },
@@ -1076,9 +1081,17 @@
           "latency_p50_s": 0.385
         },
         {
-          "model": "qwen3-32B",
+          "model": "gemma-4-31b-fast",
           "reasoning_effort": "default",
           "rank": 3,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433
+        },
+        {
+          "model": "qwen3-32B",
+          "reasoning_effort": "default",
+          "rank": 4,
           "quality_score": 82,
           "cost_per_quality": 0.0001136,
           "cost_per_hour_usd": 0.003042,
@@ -1087,20 +1100,11 @@
         {
           "model": "mercury-voice",
           "reasoning_effort": "low",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 88,
           "cost_per_quality": 0.0003426,
           "cost_per_hour_usd": 0.006203,
           "latency_p50_s": 0.546
-        },
-        {
-          "model": "gemini-2.5-flash-lite",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 88,
-          "cost_per_quality": 0.0000685,
-          "cost_per_hour_usd": 0.002647,
-          "latency_p50_s": 0.699
         }
       ]
     },
@@ -1115,9 +1119,17 @@
       ],
       "models": [
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.00005704,
+          "latency_p50_s": 0.433
+        },
+        {
           "model": "mercury-3",
           "reasoning_effort": "none",
-          "rank": 1,
+          "rank": 2,
           "quality_score": 88,
           "cost_per_quality": 0.00006523,
           "cost_per_hour_usd": 0.002392,
@@ -1126,7 +1138,7 @@
         {
           "model": "mercury-voice",
           "reasoning_effort": "low",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 88,
           "cost_per_quality": 0.0003426,
           "cost_per_hour_usd": 0.006203,
@@ -1135,7 +1147,7 @@
         {
           "model": "gemini-2.5-flash-lite",
           "reasoning_effort": "default",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 88,
           "cost_per_quality": 0.0000685,
           "cost_per_hour_usd": 0.002647,
@@ -1164,9 +1176,18 @@
           "task_quality_score": 99
         },
         {
-          "model": "gemini-3.5-flash",
+          "model": "gemma-4-31b-fast",
           "reasoning_effort": "default",
           "rank": 2,
+          "quality_score": 98,
+          "cost_per_quality": 0.0001235,
+          "latency_p50_s": 1.54,
+          "task_quality_score": 98
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "reasoning_effort": "default",
+          "rank": 3,
           "quality_score": 92,
           "cost_per_quality": 0.01875,
           "cost_per_hour_usd": 0.1879,
@@ -1174,33 +1195,23 @@
           "task_quality_score": 98
         },
         {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "rank": 4,
+          "quality_score": 93,
+          "cost_per_quality": 0.03807,
+          "cost_per_hour_usd": 0.3553,
+          "latency_p50_s": 16.475,
+          "task_quality_score": 98
+        },
+        {
           "model": "gpt-6-luna",
           "reasoning_effort": "high",
-          "rank": 3,
+          "rank": 5,
           "quality_score": 93,
           "cost_per_quality": 0.0004221,
           "cost_per_hour_usd": 0.006239,
           "latency_p50_s": 5.268,
-          "task_quality_score": 97
-        },
-        {
-          "model": "deepseek-v4.1-flash-1017",
-          "reasoning_effort": "default",
-          "rank": 4,
-          "quality_score": 92,
-          "cost_per_quality": 0.002003,
-          "cost_per_hour_usd": 0.02434,
-          "latency_p50_s": 6.555,
-          "task_quality_score": 97
-        },
-        {
-          "model": "deepseek-v4.1-flash",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 92,
-          "cost_per_quality": 0.002661,
-          "cost_per_hour_usd": 0.01939,
-          "latency_p50_s": 19.724,
           "task_quality_score": 97
         }
       ]
@@ -1236,9 +1247,18 @@
           "task_quality_score": 96
         },
         {
-          "model": "gemma-4-31b",
+          "model": "gemma-4-31b-fast",
           "reasoning_effort": "default",
           "rank": 3,
+          "quality_score": 98,
+          "cost_per_quality": 0.0001235,
+          "latency_p50_s": 1.54,
+          "task_quality_score": 98
+        },
+        {
+          "model": "gemma-4-31b",
+          "reasoning_effort": "default",
+          "rank": 4,
           "quality_score": 89,
           "cost_per_quality": 0.0001773,
           "cost_per_hour_usd": 0.003596,
@@ -1248,22 +1268,12 @@
         {
           "model": "gemma-4-31b",
           "reasoning_effort": "none",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 91,
           "cost_per_quality": 0.0001729,
           "cost_per_hour_usd": 0.003634,
           "latency_p50_s": 1.674,
           "task_quality_score": 96
-        },
-        {
-          "model": "glm-5.3-flash",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 90,
-          "cost_per_quality": 0.0008623,
-          "cost_per_hour_usd": 0.005672,
-          "latency_p50_s": 5.647,
-          "task_quality_score": 95
         }
       ]
     },
@@ -1660,23 +1670,23 @@
           "task_quality_score": 98
         },
         {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "rank": 4,
+          "quality_score": 93,
+          "cost_per_quality": 0.03807,
+          "cost_per_hour_usd": 0.3553,
+          "latency_p50_s": 16.475,
+          "task_quality_score": 98
+        },
+        {
           "model": "gemini-3.8-flash",
           "reasoning_effort": "low",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 91,
           "cost_per_quality": 0.001235,
           "cost_per_hour_usd": 0.02664,
           "latency_p50_s": 2.296,
-          "task_quality_score": 97
-        },
-        {
-          "model": "deepseek-v4.1-flash",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 92,
-          "cost_per_quality": 0.002661,
-          "cost_per_hour_usd": 0.01939,
-          "latency_p50_s": 19.724,
           "task_quality_score": 97
         }
       ]
@@ -2126,9 +2136,17 @@
       ],
       "models": [
         {
-          "model": "gemini-4-argon",
+          "model": "gemma-4-31b-fast",
           "reasoning_effort": "default",
           "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.0001235,
+          "latency_p50_s": 1.54
+        },
+        {
+          "model": "gemini-4-argon",
+          "reasoning_effort": "default",
+          "rank": 2,
           "quality_score": 94,
           "cost_per_quality": 0.003433,
           "cost_per_hour_usd": 0.07282,
@@ -2137,7 +2155,7 @@
         {
           "model": "gpt-6-astra",
           "reasoning_effort": "default",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 94,
           "cost_per_quality": 0.01789,
           "cost_per_hour_usd": 0.374,
@@ -2146,7 +2164,7 @@
         {
           "model": "gpt-6-luna",
           "reasoning_effort": "high",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 93,
           "cost_per_quality": 0.0004221,
           "cost_per_hour_usd": 0.006239,
@@ -2155,20 +2173,11 @@
         {
           "model": "gpt-6.1-terra",
           "reasoning_effort": "default",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 93,
           "cost_per_quality": 0.002011,
           "cost_per_hour_usd": 0.03854,
           "latency_p50_s": 1.635
-        },
-        {
-          "model": "gpt-6.1-sol",
-          "reasoning_effort": "default",
-          "rank": 5,
-          "quality_score": 93,
-          "cost_per_quality": 0.004256,
-          "cost_per_hour_usd": 0.09065,
-          "latency_p50_s": 6.761
         }
       ]
     },
@@ -2183,9 +2192,17 @@
       ],
       "models": [
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.0001235,
+          "latency_p50_s": 1.54
+        },
+        {
           "model": "mercury-3",
           "reasoning_effort": "none",
-          "rank": 1,
+          "rank": 2,
           "quality_score": 82,
           "cost_per_quality": 0.0001544,
           "cost_per_hour_usd": 0.002782,
@@ -2194,7 +2211,7 @@
         {
           "model": "gpt-6-luna",
           "reasoning_effort": "none",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 89,
           "cost_per_quality": 0.0001686,
           "cost_per_hour_usd": 0.003378,
@@ -2203,7 +2220,7 @@
         {
           "model": "gemma-4-31b",
           "reasoning_effort": "none",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 91,
           "cost_per_quality": 0.0001729,
           "cost_per_hour_usd": 0.003634,
@@ -2212,20 +2229,11 @@
         {
           "model": "gemma-4-31b",
           "reasoning_effort": "default",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 89,
           "cost_per_quality": 0.0001773,
           "cost_per_hour_usd": 0.003596,
           "latency_p50_s": 1.508
-        },
-        {
-          "model": "gemma-4-31b",
-          "reasoning_effort": "low",
-          "rank": 5,
-          "quality_score": 84,
-          "cost_per_quality": 0.0002087,
-          "cost_per_hour_usd": 0.003653,
-          "latency_p50_s": 1.629
         }
       ]
     },
@@ -2297,9 +2305,17 @@
       ],
       "models": [
         {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "rank": 1,
+          "quality_score": 98,
+          "cost_per_quality": 0.0001235,
+          "latency_p50_s": 1.54
+        },
+        {
           "model": "gpt-6-luna",
           "reasoning_effort": "none",
-          "rank": 1,
+          "rank": 2,
           "quality_score": 89,
           "cost_per_quality": 0.0001686,
           "cost_per_hour_usd": 0.003378,
@@ -2308,7 +2324,7 @@
         {
           "model": "gemma-4-31b",
           "reasoning_effort": "default",
-          "rank": 2,
+          "rank": 3,
           "quality_score": 89,
           "cost_per_quality": 0.0001773,
           "cost_per_hour_usd": 0.003596,
@@ -2317,7 +2333,7 @@
         {
           "model": "gemini-3.5-flash-lite",
           "reasoning_effort": "low",
-          "rank": 3,
+          "rank": 4,
           "quality_score": 87,
           "cost_per_quality": 0.0007613,
           "cost_per_hour_usd": 0.01548,
@@ -2326,20 +2342,11 @@
         {
           "model": "gpt-4.1",
           "reasoning_effort": "default",
-          "rank": 4,
+          "rank": 5,
           "quality_score": 87,
           "cost_per_quality": 0.002928,
           "cost_per_hour_usd": 0.05951,
           "latency_p50_s": 1.156
-        },
-        {
-          "model": "mercury-voice",
-          "reasoning_effort": "low",
-          "rank": 5,
-          "quality_score": 86,
-          "cost_per_quality": 0.0005554,
-          "cost_per_hour_usd": 0.00675,
-          "latency_p50_s": 0.804
         }
       ]
     },

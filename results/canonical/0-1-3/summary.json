@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T17:26:01.825757188Z",
+  "generated_at": "2026-12-02T17:03:20.165283287Z",
   "sources": [
     "report-claude-5-5-opus.json",
     "report-claude-opus-5-5.json",
@@ -5091,6 +5091,207 @@
           }
         },
         {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "30s",
+          "quality_score": 95,
+          "total_cost_usd": 0.823194,
+          "cost_per_quality": 0.01733,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.3321,
+          "latency": {
+            "n": 50,
+            "min": 4.077,
+            "max": 38.95,
+            "mean": 12.229,
+            "p50": 11.228,
+            "p95": 22.25
+          },
+          "tokens_per_second": 79.746,
+          "ttft": {
+            "n": 50,
+            "min": 3.858,
+            "max": 26.549,
+            "mean": 9.385,
+            "p50": 8.366,
+            "p95": 23.607
+          },
+          "task_quality": {
+            "dictation": 100,
+            "information_extraction": 88,
+            "summarization": 98,
+            "text_correction": 93
+          },
+          "task_cost_usd": {
+            "dictation": 0.19062,
+            "information_extraction": 0.186666,
+            "summarization": 0.176571,
+            "text_correction": 0.269337
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.009531,
+            "information_extraction": 0.02121,
+            "summarization": 0.01802,
+            "text_correction": 0.02896
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.2816,
+            "information_extraction": 0.3314,
+            "summarization": 0.3447,
+            "text_correction": 0.3709
+          }
+        },
+        {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "120s",
+          "quality_score": 93,
+          "total_cost_usd": 1.770312,
+          "cost_per_quality": 0.03807,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.3553,
+          "latency": {
+            "n": 50,
+            "min": 8.972,
+            "max": 72.656,
+            "mean": 22.066,
+            "p50": 16.475,
+            "p95": 46.488
+          },
+          "tokens_per_second": 98.583,
+          "ttft": {
+            "n": 50,
+            "min": 7.217,
+            "max": 100.225,
+            "mean": 20.114,
+            "p50": 13.507,
+            "p95": 51.063
+          },
+          "task_quality": {
+            "dictation": 98,
+            "information_extraction": 88,
+            "summarization": 97,
+            "text_correction": 90
+          },
+          "task_cost_usd": {
+            "dictation": 0.536412,
+            "information_extraction": 0.325833,
+            "summarization": 0.272313,
+            "text_correction": 0.635754
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.02737,
+            "information_extraction": 0.03703,
+            "summarization": 0.02807,
+            "text_correction": 0.07064
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.3482,
+            "information_extraction": 0.3365,
+            "summarization": 0.3335,
+            "text_correction": 0.3835
+          }
+        },
+        {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "900s",
+          "quality_score": 86,
+          "total_cost_usd": 3.658455,
+          "cost_per_quality": 0.1418,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.3281,
+          "latency": {
+            "n": 30,
+            "min": 20.683,
+            "max": 171.686,
+            "mean": 66.566,
+            "p50": 42.169,
+            "p95": 145.057
+          },
+          "tokens_per_second": 108.512,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 76,
+            "summarization": 90,
+            "text_correction": 90
+          },
+          "task_cost_usd": {
+            "information_extraction": 0.857331,
+            "summarization": 0.550584,
+            "text_correction": 2.25054
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.1128,
+            "summarization": 0.06118,
+            "text_correction": 0.2501
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.2962,
+            "summarization": 0.255,
+            "text_correction": 0.3691
+          }
+        },
+        {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "3600s",
+          "quality_score": 83,
+          "total_cost_usd": 7.655457,
+          "cost_per_quality": 0.318,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.264,
+          "latency": {
+            "n": 29,
+            "min": 21.292,
+            "max": 436.707,
+            "mean": 128.164,
+            "p50": 54.786,
+            "p95": 364.002
+          },
+          "error_count": 1,
+          "tokens_per_second": 111.906,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 74,
+            "summarization": 88,
+            "text_correction": 86
+          },
+          "task_cost_usd": {
+            "information_extraction": 1.407072,
+            "summarization": 0.947697,
+            "text_correction": 5.300688
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.1901,
+            "summarization": 0.1077,
+            "text_correction": 0.6848
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.1968,
+            "summarization": 0.1564,
+            "text_correction": 0.3357
+          }
+        },
+        {
           "model": "gemma-4-31b",
           "reasoning_effort": "default",
           "bucket": "30s",
@@ -5481,6 +5682,74 @@
             "information_extraction": 0.002772,
             "summarization": 0.002678,
             "text_correction": 0.004777
+          }
+        },
+        {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "bucket": "30s",
+          "quality_score": 98,
+          "total_cost_usd": 0.001118,
+          "cost_per_quality": 0.00005704,
+          "latency": {
+            "n": 20,
+            "min": 0.322,
+            "max": 0.552,
+            "mean": 0.439,
+            "p50": 0.433,
+            "p95": 0.528
+          },
+          "tokens_per_second": 68.149,
+          "ttft": {
+            "n": 20,
+            "min": 0.091,
+            "max": 0.11,
+            "mean": 0.097,
+            "p50": 0.096,
+            "p95": 0.098
+          },
+          "task_quality": {
+            "dictation": 98
+          },
+          "task_cost_usd": {
+            "dictation": 0.001118
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.00005704
+          }
+        },
+        {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "bucket": "120s",
+          "quality_score": 98,
+          "total_cost_usd": 0.002421,
+          "cost_per_quality": 0.0001235,
+          "latency": {
+            "n": 20,
+            "min": 1.295,
+            "max": 2.836,
+            "mean": 1.783,
+            "p50": 1.54,
+            "p95": 2.835
+          },
+          "tokens_per_second": 82.925,
+          "ttft": {
+            "n": 20,
+            "min": 0.073,
+            "max": 0.12,
+            "mean": 0.099,
+            "p50": 0.098,
+            "p95": 0.119
+          },
+          "task_quality": {
+            "dictation": 98
+          },
+          "task_cost_usd": {
+            "dictation": 0.002421
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.0001235
           }
         },
         {
@@ -11826,9 +12095,9 @@
           "model": "qwen3-32B",
           "reasoning_effort": "default",
           "bucket": "900s",
-          "quality_score": 62,
+          "quality_score": 61,
           "total_cost_usd": 0.033422,
-          "cost_per_quality": 0.001797,
+          "cost_per_quality": 0.001826,
           "hourly_prompt_tokens": 13243,
           "hourly_completion_tokens": 804,
           "cost_per_hour_usd": 0.003754,
@@ -25011,6 +25280,275 @@
           }
         },
         {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "30s",
+          "quality_score": 94,
+          "total_cost_usd": 0.823194,
+          "cost_per_quality": 0.01751,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.3321,
+          "latency": {
+            "n": 50,
+            "min": 4.077,
+            "max": 38.95,
+            "mean": 12.229,
+            "p50": 11.228,
+            "p95": 22.25
+          },
+          "tokens_per_second": 79.746,
+          "ttft": {
+            "n": 50,
+            "min": 3.858,
+            "max": 26.549,
+            "mean": 9.385,
+            "p50": 8.366,
+            "p95": 23.607
+          },
+          "task_quality": {
+            "dictation": 100,
+            "information_extraction": 88,
+            "summarization": 100,
+            "text_correction": 88
+          },
+          "task_cost_usd": {
+            "dictation": 0.19062,
+            "information_extraction": 0.186666,
+            "summarization": 0.176571,
+            "text_correction": 0.269337
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.009531,
+            "information_extraction": 0.02121,
+            "summarization": 0.01766,
+            "text_correction": 0.03061
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.2816,
+            "information_extraction": 0.3314,
+            "summarization": 0.3447,
+            "text_correction": 0.3709
+          }
+        },
+        {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "120s",
+          "quality_score": 93,
+          "total_cost_usd": 1.770312,
+          "cost_per_quality": 0.03807,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.3553,
+          "latency": {
+            "n": 50,
+            "min": 8.972,
+            "max": 72.656,
+            "mean": 22.066,
+            "p50": 16.475,
+            "p95": 46.488
+          },
+          "tokens_per_second": 98.583,
+          "ttft": {
+            "n": 50,
+            "min": 7.217,
+            "max": 100.225,
+            "mean": 20.114,
+            "p50": 13.507,
+            "p95": 51.063
+          },
+          "task_quality": {
+            "dictation": 98,
+            "information_extraction": 88,
+            "summarization": 100,
+            "text_correction": 86
+          },
+          "task_cost_usd": {
+            "dictation": 0.536412,
+            "information_extraction": 0.325833,
+            "summarization": 0.272313,
+            "text_correction": 0.635754
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.02737,
+            "information_extraction": 0.03703,
+            "summarization": 0.02723,
+            "text_correction": 0.07392
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.3482,
+            "information_extraction": 0.3365,
+            "summarization": 0.3335,
+            "text_correction": 0.3835
+          }
+        },
+        {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "900s",
+          "quality_score": 84,
+          "total_cost_usd": 3.658455,
+          "cost_per_quality": 0.1452,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.3281,
+          "latency": {
+            "n": 30,
+            "min": 20.683,
+            "max": 171.686,
+            "mean": 66.566,
+            "p50": 42.169,
+            "p95": 145.057
+          },
+          "tokens_per_second": 108.512,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 78,
+            "summarization": 97,
+            "text_correction": 78
+          },
+          "task_cost_usd": {
+            "information_extraction": 0.857331,
+            "summarization": 0.550584,
+            "text_correction": 2.25054
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.1099,
+            "summarization": 0.05676,
+            "text_correction": 0.2885
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.2962,
+            "summarization": 0.255,
+            "text_correction": 0.3691
+          }
+        },
+        {
+          "model": "gemini-4-neon",
+          "reasoning_effort": "default",
+          "bucket": "3600s",
+          "quality_score": 79,
+          "total_cost_usd": 7.655457,
+          "cost_per_quality": 0.3342,
+          "hourly_prompt_tokens": 13960,
+          "hourly_completion_tokens": 14807,
+          "cost_per_hour_usd": 0.264,
+          "latency": {
+            "n": 29,
+            "min": 21.292,
+            "max": 436.707,
+            "mean": 128.164,
+            "p50": 54.786,
+            "p95": 364.002
+          },
+          "error_count": 1,
+          "tokens_per_second": 111.906,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 73,
+            "summarization": 93,
+            "text_correction": 71
+          },
+          "task_cost_usd": {
+            "information_extraction": 1.407072,
+            "summarization": 0.947697,
+            "text_correction": 5.300688
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.1927,
+            "summarization": 0.1019,
+            "text_correction": 0.8295
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.1968,
+            "summarization": 0.1564,
+            "text_correction": 0.3357
+          }
+        },
+        {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "bucket": "30s",
+          "quality_score": 98,
+          "total_cost_usd": 0.001118,
+          "cost_per_quality": 0.00005704,
+          "latency": {
+            "n": 20,
+            "min": 0.322,
+            "max": 0.552,
+            "mean": 0.439,
+            "p50": 0.433,
+            "p95": 0.528
+          },
+          "tokens_per_second": 68.149,
+          "ttft": {
+            "n": 20,
+            "min": 0.091,
+            "max": 0.11,
+            "mean": 0.097,
+            "p50": 0.096,
+            "p95": 0.098
+          },
+          "task_quality": {
+            "dictation": 98
+          },
+          "task_cost_usd": {
+            "dictation": 0.001118
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.00005704
+          }
+        },
+        {
+          "model": "gemma-4-31b-fast",
+          "reasoning_effort": "default",
+          "bucket": "120s",
+          "quality_score": 98,
+          "total_cost_usd": 0.002421,
+          "cost_per_quality": 0.0001235,
+          "latency": {
+            "n": 20,
+            "min": 1.295,
+            "max": 2.836,
+            "mean": 1.783,
+            "p50": 1.54,
+            "p95": 2.835
+          },
+          "tokens_per_second": 82.925,
+          "ttft": {
+            "n": 20,
+            "min": 0.073,
+            "max": 0.12,
+            "mean": 0.099,
+            "p50": 0.098,
+            "p95": 0.119
+          },
+          "task_quality": {
+            "dictation": 98
+          },
+          "task_cost_usd": {
+            "dictation": 0.002421
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.0001235
+          }
+        },
+        {
           "model": "gpt-6.1-terra",
           "reasoning_effort": "default",
           "bucket": "30s",
@@ -30836,6 +31374,207 @@
       }
     },
     {
+      "model": "gemini-4-neon",
+      "reasoning_effort": "default",
+      "bucket": "30s",
+      "quality_score": 94,
+      "total_cost_usd": 1.646388,
+      "cost_per_quality": 0.01751,
+      "hourly_prompt_tokens": 13960,
+      "hourly_completion_tokens": 14807,
+      "cost_per_hour_usd": 0.3321,
+      "latency": {
+        "n": 100,
+        "min": 4.077,
+        "max": 38.95,
+        "mean": 12.229,
+        "p50": 11.228,
+        "p95": 22.25
+      },
+      "tokens_per_second": 79.746,
+      "ttft": {
+        "n": 50,
+        "min": 3.858,
+        "max": 26.549,
+        "mean": 9.385,
+        "p50": 8.366,
+        "p95": 23.607
+      },
+      "task_quality": {
+        "dictation": 100,
+        "information_extraction": 88,
+        "summarization": 99,
+        "text_correction": 90
+      },
+      "task_cost_usd": {
+        "dictation": 0.38124,
+        "information_extraction": 0.373332,
+        "summarization": 0.353142,
+        "text_correction": 0.538674
+      },
+      "task_cost_per_quality": {
+        "dictation": 0.009531,
+        "information_extraction": 0.02121,
+        "summarization": 0.01784,
+        "text_correction": 0.02993
+      },
+      "task_cost_per_hour_usd": {
+        "dictation": 0.2816,
+        "information_extraction": 0.3314,
+        "summarization": 0.3447,
+        "text_correction": 0.3709
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "reasoning_effort": "default",
+      "bucket": "120s",
+      "quality_score": 93,
+      "total_cost_usd": 3.540624,
+      "cost_per_quality": 0.03807,
+      "hourly_prompt_tokens": 13960,
+      "hourly_completion_tokens": 14807,
+      "cost_per_hour_usd": 0.3553,
+      "latency": {
+        "n": 100,
+        "min": 8.972,
+        "max": 72.656,
+        "mean": 22.066,
+        "p50": 16.475,
+        "p95": 46.488
+      },
+      "tokens_per_second": 98.583,
+      "ttft": {
+        "n": 50,
+        "min": 7.217,
+        "max": 100.225,
+        "mean": 20.114,
+        "p50": 13.507,
+        "p95": 51.063
+      },
+      "task_quality": {
+        "dictation": 98,
+        "information_extraction": 88,
+        "summarization": 98,
+        "text_correction": 88
+      },
+      "task_cost_usd": {
+        "dictation": 1.072824,
+        "information_extraction": 0.651666,
+        "summarization": 0.544626,
+        "text_correction": 1.271508
+      },
+      "task_cost_per_quality": {
+        "dictation": 0.02737,
+        "information_extraction": 0.03703,
+        "summarization": 0.02779,
+        "text_correction": 0.07224
+      },
+      "task_cost_per_hour_usd": {
+        "dictation": 0.3482,
+        "information_extraction": 0.3365,
+        "summarization": 0.3335,
+        "text_correction": 0.3835
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "reasoning_effort": "default",
+      "bucket": "900s",
+      "quality_score": 85,
+      "total_cost_usd": 7.31691,
+      "cost_per_quality": 0.1435,
+      "hourly_prompt_tokens": 13960,
+      "hourly_completion_tokens": 14807,
+      "cost_per_hour_usd": 0.3281,
+      "latency": {
+        "n": 60,
+        "min": 20.683,
+        "max": 171.686,
+        "mean": 66.566,
+        "p50": 42.169,
+        "p95": 145.057
+      },
+      "tokens_per_second": 108.512,
+      "ttft": {
+        "n": 0,
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0
+      },
+      "task_quality": {
+        "information_extraction": 77,
+        "summarization": 93,
+        "text_correction": 84
+      },
+      "task_cost_usd": {
+        "information_extraction": 1.714662,
+        "summarization": 1.101168,
+        "text_correction": 4.50108
+      },
+      "task_cost_per_quality": {
+        "information_extraction": 0.1113,
+        "summarization": 0.0592,
+        "text_correction": 0.2679
+      },
+      "task_cost_per_hour_usd": {
+        "information_extraction": 0.2962,
+        "summarization": 0.255,
+        "text_correction": 0.3691
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "reasoning_effort": "default",
+      "bucket": "3600s",
+      "quality_score": 81,
+      "total_cost_usd": 15.310914,
+      "cost_per_quality": 0.3259,
+      "hourly_prompt_tokens": 13960,
+      "hourly_completion_tokens": 14807,
+      "cost_per_hour_usd": 0.264,
+      "latency": {
+        "n": 58,
+        "min": 21.292,
+        "max": 436.707,
+        "mean": 128.164,
+        "p50": 54.786,
+        "p95": 364.002
+      },
+      "error_count": 2,
+      "tokens_per_second": 111.906,
+      "ttft": {
+        "n": 0,
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0
+      },
+      "task_quality": {
+        "information_extraction": 73,
+        "summarization": 91,
+        "text_correction": 79
+      },
+      "task_cost_usd": {
+        "information_extraction": 2.814144,
+        "summarization": 1.895394,
+        "text_correction": 10.601376
+      },
+      "task_cost_per_quality": {
+        "information_extraction": 0.1927,
+        "summarization": 0.1041,
+        "text_correction": 0.7455
+      },
+      "task_cost_per_hour_usd": {
+        "information_extraction": 0.1968,
+        "summarization": 0.1564,
+        "text_correction": 0.3357
+      }
+    },
+    {
       "model": "gemma-4-31b",
       "reasoning_effort": "default",
       "bucket": "30s",
@@ -31426,6 +32165,74 @@
         "information_extraction": 0.002779,
         "summarization": 0.002707,
         "text_correction": 0.004841
+      }
+    },
+    {
+      "model": "gemma-4-31b-fast",
+      "reasoning_effort": "default",
+      "bucket": "30s",
+      "quality_score": 98,
+      "total_cost_usd": 0.002236,
+      "cost_per_quality": 0.00005704,
+      "latency": {
+        "n": 40,
+        "min": 0.322,
+        "max": 0.552,
+        "mean": 0.439,
+        "p50": 0.433,
+        "p95": 0.528
+      },
+      "tokens_per_second": 68.149,
+      "ttft": {
+        "n": 20,
+        "min": 0.091,
+        "max": 0.11,
+        "mean": 0.097,
+        "p50": 0.096,
+        "p95": 0.098
+      },
+      "task_quality": {
+        "dictation": 98
+      },
+      "task_cost_usd": {
+        "dictation": 0.002236
+      },
+      "task_cost_per_quality": {
+        "dictation": 0.00005704
+      }
+    },
+    {
+      "model": "gemma-4-31b-fast",
+      "reasoning_effort": "default",
+      "bucket": "120s",
+      "quality_score": 98,
+      "total_cost_usd": 0.004842,
+      "cost_per_quality": 0.0001235,
+      "latency": {
+        "n": 40,
+        "min": 1.295,
+        "max": 2.836,
+        "mean": 1.783,
+        "p50": 1.54,
+        "p95": 2.835
+      },
+      "tokens_per_second": 82.925,
+      "ttft": {
+        "n": 20,
+        "min": 0.073,
+        "max": 0.12,
+        "mean": 0.099,
+        "p50": 0.098,
+        "p95": 0.119
+      },
+      "task_quality": {
+        "dictation": 98
+      },
+      "task_cost_usd": {
+        "dictation": 0.004842
+      },
+      "task_cost_per_quality": {
+        "dictation": 0.0001235
       }
     },
     {
