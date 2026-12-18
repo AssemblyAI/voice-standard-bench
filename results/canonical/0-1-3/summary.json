@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:03:20.165283287Z",
+  "generated_at": "2026-12-18T08:53:44.846005677Z",
   "sources": [
     "report-claude-5-5-opus.json",
     "report-claude-opus-5-5.json",
@@ -83,6 +83,207 @@
     {
       "judge": "claude-opus-5-5",
       "summary": [
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "30s",
+          "quality_score": 89,
+          "total_cost_usd": 0.009569,
+          "cost_per_quality": 0.000215,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.007357,
+          "latency": {
+            "n": 50,
+            "min": 0.284,
+            "max": 1.16,
+            "mean": 0.591,
+            "p50": 0.568,
+            "p95": 0.987
+          },
+          "tokens_per_second": 95.362,
+          "ttft": {
+            "n": 50,
+            "min": 0.068,
+            "max": 0.139,
+            "mean": 0.116,
+            "p50": 0.124,
+            "p95": 0.136
+          },
+          "task_quality": {
+            "dictation": 99,
+            "information_extraction": 76,
+            "summarization": 91,
+            "text_correction": 91
+          },
+          "task_cost_usd": {
+            "dictation": 0.00347,
+            "information_extraction": 0.002246,
+            "summarization": 0.001611,
+            "text_correction": 0.002242
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.0001753,
+            "information_extraction": 0.0002955,
+            "summarization": 0.000177,
+            "text_correction": 0.0002464
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.006604,
+            "information_extraction": 0.007564,
+            "summarization": 0.007349,
+            "text_correction": 0.008656
+          }
+        },
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "120s",
+          "quality_score": 88,
+          "total_cost_usd": 0.01946,
+          "cost_per_quality": 0.0004423,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.008342,
+          "latency": {
+            "n": 50,
+            "min": 0.717,
+            "max": 3.381,
+            "mean": 1.621,
+            "p50": 1.211,
+            "p95": 3.072
+          },
+          "tokens_per_second": 106.224,
+          "ttft": {
+            "n": 50,
+            "min": 0.087,
+            "max": 0.209,
+            "mean": 0.142,
+            "p50": 0.137,
+            "p95": 0.186
+          },
+          "task_quality": {
+            "dictation": 97,
+            "information_extraction": 84,
+            "summarization": 85,
+            "text_correction": 86
+          },
+          "task_cost_usd": {
+            "dictation": 0.006415,
+            "information_extraction": 0.00356,
+            "summarization": 0.003182,
+            "text_correction": 0.006303
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.0003307,
+            "information_extraction": 0.0004238,
+            "summarization": 0.0003744,
+            "text_correction": 0.0007329
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.008148,
+            "information_extraction": 0.007205,
+            "summarization": 0.00737,
+            "text_correction": 0.01017
+          }
+        },
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "900s",
+          "quality_score": 69,
+          "total_cost_usd": 0.066824,
+          "cost_per_quality": 0.003228,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.008722,
+          "latency": {
+            "n": 30,
+            "min": 1.44,
+            "max": 41.031,
+            "mean": 10.468,
+            "p50": 4.097,
+            "p95": 30.837
+          },
+          "tokens_per_second": 89.172,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 47,
+            "summarization": 80,
+            "text_correction": 81
+          },
+          "task_cost_usd": {
+            "information_extraction": 0.014187,
+            "summarization": 0.013338,
+            "text_correction": 0.039299
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.003019,
+            "summarization": 0.001667,
+            "text_correction": 0.004852
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.006763,
+            "summarization": 0.006645,
+            "text_correction": 0.01105
+          }
+        },
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "3600s",
+          "quality_score": 50,
+          "total_cost_usd": 0.22363,
+          "cost_per_quality": 0.01542,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.007711,
+          "latency": {
+            "n": 29,
+            "min": 4.497,
+            "max": 101.255,
+            "mean": 35.733,
+            "p50": 11.461,
+            "p95": 100.473
+          },
+          "error_count": 1,
+          "tokens_per_second": 60.224,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 27,
+            "summarization": 81,
+            "text_correction": 41
+          },
+          "task_cost_usd": {
+            "information_extraction": 0.055158,
+            "summarization": 0.052284,
+            "text_correction": 0.116188
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.02043,
+            "summarization": 0.006455,
+            "text_correction": 0.03149
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.006337,
+            "summarization": 0.006156,
+            "text_correction": 0.009845
+          }
+        },
         {
           "model": "beam-1.0",
           "reasoning_effort": "default",
@@ -24878,6 +25079,207 @@
       "judge": "gpt-6.1-sol",
       "summary": [
         {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "30s",
+          "quality_score": 91,
+          "total_cost_usd": 0.009569,
+          "cost_per_quality": 0.0002103,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.007357,
+          "latency": {
+            "n": 50,
+            "min": 0.284,
+            "max": 1.16,
+            "mean": 0.591,
+            "p50": 0.568,
+            "p95": 0.987
+          },
+          "tokens_per_second": 95.362,
+          "ttft": {
+            "n": 50,
+            "min": 0.068,
+            "max": 0.139,
+            "mean": 0.116,
+            "p50": 0.124,
+            "p95": 0.136
+          },
+          "task_quality": {
+            "dictation": 99,
+            "information_extraction": 83,
+            "summarization": 95,
+            "text_correction": 86
+          },
+          "task_cost_usd": {
+            "dictation": 0.00347,
+            "information_extraction": 0.002246,
+            "summarization": 0.001611,
+            "text_correction": 0.002242
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.0001753,
+            "information_extraction": 0.0002706,
+            "summarization": 0.0001696,
+            "text_correction": 0.0002607
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.006604,
+            "information_extraction": 0.007564,
+            "summarization": 0.007349,
+            "text_correction": 0.008656
+          }
+        },
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "120s",
+          "quality_score": 90,
+          "total_cost_usd": 0.01946,
+          "cost_per_quality": 0.0004324,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.008342,
+          "latency": {
+            "n": 50,
+            "min": 0.717,
+            "max": 3.381,
+            "mean": 1.621,
+            "p50": 1.211,
+            "p95": 3.072
+          },
+          "tokens_per_second": 106.224,
+          "ttft": {
+            "n": 50,
+            "min": 0.087,
+            "max": 0.209,
+            "mean": 0.142,
+            "p50": 0.137,
+            "p95": 0.186
+          },
+          "task_quality": {
+            "dictation": 97,
+            "information_extraction": 84,
+            "summarization": 92,
+            "text_correction": 89
+          },
+          "task_cost_usd": {
+            "dictation": 0.006415,
+            "information_extraction": 0.00356,
+            "summarization": 0.003182,
+            "text_correction": 0.006303
+          },
+          "task_cost_per_quality": {
+            "dictation": 0.0003307,
+            "information_extraction": 0.0004238,
+            "summarization": 0.0003459,
+            "text_correction": 0.0007082
+          },
+          "task_cost_per_hour_usd": {
+            "dictation": 0.008148,
+            "information_extraction": 0.007205,
+            "summarization": 0.00737,
+            "text_correction": 0.01017
+          }
+        },
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "900s",
+          "quality_score": 69,
+          "total_cost_usd": 0.066824,
+          "cost_per_quality": 0.003228,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.008722,
+          "latency": {
+            "n": 30,
+            "min": 1.44,
+            "max": 41.031,
+            "mean": 10.468,
+            "p50": 4.097,
+            "p95": 30.837
+          },
+          "tokens_per_second": 89.172,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 47,
+            "summarization": 85,
+            "text_correction": 74
+          },
+          "task_cost_usd": {
+            "information_extraction": 0.014187,
+            "summarization": 0.013338,
+            "text_correction": 0.039299
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.003019,
+            "summarization": 0.001569,
+            "text_correction": 0.005311
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.006763,
+            "summarization": 0.006645,
+            "text_correction": 0.01105
+          }
+        },
+        {
+          "model": "assemblyai-gemma-4-31b",
+          "reasoning_effort": "default",
+          "bucket": "3600s",
+          "quality_score": 53,
+          "total_cost_usd": 0.22363,
+          "cost_per_quality": 0.01455,
+          "hourly_prompt_tokens": 13968,
+          "hourly_completion_tokens": 2822,
+          "cost_per_hour_usd": 0.007711,
+          "latency": {
+            "n": 29,
+            "min": 4.497,
+            "max": 101.255,
+            "mean": 35.733,
+            "p50": 11.461,
+            "p95": 100.473
+          },
+          "error_count": 1,
+          "tokens_per_second": 60.224,
+          "ttft": {
+            "n": 0,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "p50": 0,
+            "p95": 0
+          },
+          "task_quality": {
+            "information_extraction": 26,
+            "summarization": 82,
+            "text_correction": 51
+          },
+          "task_cost_usd": {
+            "information_extraction": 0.055158,
+            "summarization": 0.052284,
+            "text_correction": 0.116188
+          },
+          "task_cost_per_quality": {
+            "information_extraction": 0.02121,
+            "summarization": 0.006376,
+            "text_correction": 0.02531
+          },
+          "task_cost_per_hour_usd": {
+            "information_extraction": 0.006337,
+            "summarization": 0.006156,
+            "text_correction": 0.009845
+          }
+        },
+        {
           "model": "beam-1.0",
           "reasoning_effort": "default",
           "bucket": "30s",
@@ -25753,6 +26155,207 @@
     }
   ],
   "combined": [
+    {
+      "model": "assemblyai-gemma-4-31b",
+      "reasoning_effort": "default",
+      "bucket": "30s",
+      "quality_score": 90,
+      "total_cost_usd": 0.019138,
+      "cost_per_quality": 0.0002126,
+      "hourly_prompt_tokens": 13968,
+      "hourly_completion_tokens": 2822,
+      "cost_per_hour_usd": 0.007357,
+      "latency": {
+        "n": 100,
+        "min": 0.284,
+        "max": 1.16,
+        "mean": 0.591,
+        "p50": 0.568,
+        "p95": 0.987
+      },
+      "tokens_per_second": 95.362,
+      "ttft": {
+        "n": 50,
+        "min": 0.068,
+        "max": 0.139,
+        "mean": 0.116,
+        "p50": 0.124,
+        "p95": 0.136
+      },
+      "task_quality": {
+        "dictation": 99,
+        "information_extraction": 80,
+        "summarization": 93,
+        "text_correction": 89
+      },
+      "task_cost_usd": {
+        "dictation": 0.00694,
+        "information_extraction": 0.004492,
+        "summarization": 0.003222,
+        "text_correction": 0.004484
+      },
+      "task_cost_per_quality": {
+        "dictation": 0.0001753,
+        "information_extraction": 0.0002808,
+        "summarization": 0.0001732,
+        "text_correction": 0.0002519
+      },
+      "task_cost_per_hour_usd": {
+        "dictation": 0.006604,
+        "information_extraction": 0.007564,
+        "summarization": 0.007349,
+        "text_correction": 0.008656
+      }
+    },
+    {
+      "model": "assemblyai-gemma-4-31b",
+      "reasoning_effort": "default",
+      "bucket": "120s",
+      "quality_score": 89,
+      "total_cost_usd": 0.03892,
+      "cost_per_quality": 0.0004373,
+      "hourly_prompt_tokens": 13968,
+      "hourly_completion_tokens": 2822,
+      "cost_per_hour_usd": 0.008342,
+      "latency": {
+        "n": 100,
+        "min": 0.717,
+        "max": 3.381,
+        "mean": 1.621,
+        "p50": 1.211,
+        "p95": 3.072
+      },
+      "tokens_per_second": 106.224,
+      "ttft": {
+        "n": 50,
+        "min": 0.087,
+        "max": 0.209,
+        "mean": 0.142,
+        "p50": 0.137,
+        "p95": 0.186
+      },
+      "task_quality": {
+        "dictation": 97,
+        "information_extraction": 84,
+        "summarization": 88,
+        "text_correction": 88
+      },
+      "task_cost_usd": {
+        "dictation": 0.01283,
+        "information_extraction": 0.00712,
+        "summarization": 0.006364,
+        "text_correction": 0.012606
+      },
+      "task_cost_per_quality": {
+        "dictation": 0.0003307,
+        "information_extraction": 0.0004238,
+        "summarization": 0.0003616,
+        "text_correction": 0.0007162
+      },
+      "task_cost_per_hour_usd": {
+        "dictation": 0.008148,
+        "information_extraction": 0.007205,
+        "summarization": 0.00737,
+        "text_correction": 0.01017
+      }
+    },
+    {
+      "model": "assemblyai-gemma-4-31b",
+      "reasoning_effort": "default",
+      "bucket": "900s",
+      "quality_score": 69,
+      "total_cost_usd": 0.133648,
+      "cost_per_quality": 0.003228,
+      "hourly_prompt_tokens": 13968,
+      "hourly_completion_tokens": 2822,
+      "cost_per_hour_usd": 0.008722,
+      "latency": {
+        "n": 60,
+        "min": 1.44,
+        "max": 41.031,
+        "mean": 10.468,
+        "p50": 4.097,
+        "p95": 30.837
+      },
+      "tokens_per_second": 89.172,
+      "ttft": {
+        "n": 0,
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0
+      },
+      "task_quality": {
+        "information_extraction": 47,
+        "summarization": 83,
+        "text_correction": 78
+      },
+      "task_cost_usd": {
+        "information_extraction": 0.028374,
+        "summarization": 0.026676,
+        "text_correction": 0.078598
+      },
+      "task_cost_per_quality": {
+        "information_extraction": 0.003019,
+        "summarization": 0.001607,
+        "text_correction": 0.005038
+      },
+      "task_cost_per_hour_usd": {
+        "information_extraction": 0.006763,
+        "summarization": 0.006645,
+        "text_correction": 0.01105
+      }
+    },
+    {
+      "model": "assemblyai-gemma-4-31b",
+      "reasoning_effort": "default",
+      "bucket": "3600s",
+      "quality_score": 51,
+      "total_cost_usd": 0.44726,
+      "cost_per_quality": 0.01512,
+      "hourly_prompt_tokens": 13968,
+      "hourly_completion_tokens": 2822,
+      "cost_per_hour_usd": 0.007711,
+      "latency": {
+        "n": 58,
+        "min": 4.497,
+        "max": 101.255,
+        "mean": 35.733,
+        "p50": 11.461,
+        "p95": 100.473
+      },
+      "error_count": 2,
+      "tokens_per_second": 60.224,
+      "ttft": {
+        "n": 0,
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0
+      },
+      "task_quality": {
+        "information_extraction": 26,
+        "summarization": 81,
+        "text_correction": 46
+      },
+      "task_cost_usd": {
+        "information_extraction": 0.110316,
+        "summarization": 0.104568,
+        "text_correction": 0.232376
+      },
+      "task_cost_per_quality": {
+        "information_extraction": 0.02121,
+        "summarization": 0.006455,
+        "text_correction": 0.02806
+      },
+      "task_cost_per_hour_usd": {
+        "information_extraction": 0.006337,
+        "summarization": 0.006156,
+        "text_correction": 0.009845
+      }
+    },
     {
       "model": "beam-1.0",
       "reasoning_effort": "default",
